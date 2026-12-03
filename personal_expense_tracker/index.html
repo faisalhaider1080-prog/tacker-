@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#overview">PennyWise</a>
+      <nav aria-label="Main navigation">
+        <a href="#overview">Overview</a>
+        <a href="#transactions">Transactions</a>
+        <a href="#budget">Budget</a>
+        <a href="#reports">Reports</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="welcome" id="overview">
+      <div>
+        <p class="eyebrow">PERSONAL FINANCE DASHBOARD</p>
+        <h1>Know where your money goes.</h1>
+        <p class="intro">A simple monthly view of income, spending and savings.</p>
+      </div>
+      <div class="month-pill">December 2026</div>
+    </section>
+
+    <section class="summary" aria-label="Monthly summary">
+      <article class="stat balance">
+        <p>Available balance</p><h2>₹18,450</h2><span>Income minus expenses</span>
+      </article>
+      <article class="stat">
+        <p>Total income</p><h2>₹32,000</h2><span class="positive">＋ Monthly income</span>
+      </article>
+      <article class="stat">
+        <p>Total expenses</p><h2>₹13,550</h2><span class="negative">－ Monthly spending</span>
+      </article>
+    </section>
+
+    <section class="panel" id="transactions">
+      <div class="section-head">
+        <div><p class="eyebrow">ACTIVITY</p><h2>Recent transactions</h2></div>
+        <span class="tag">Sample data</span>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Date</th><th>Description</th><th>Category</th><th>Type</th><th class="right">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>03 Dec</td><td>Monthly allowance</td><td>Income</td><td><span class="chip in">Income</span></td><td class="right amount-in">+ ₹12,000</td></tr>
+            <tr><td>02 Dec</td><td>Groceries</td><td>Food</td><td><span class="chip out">Expense</span></td><td class="right amount-out">− ₹1,850</td></tr>
+            <tr><td>01 Dec</td><td>Bus pass</td><td>Travel</td><td><span class="chip out">Expense</span></td><td class="right amount-out">− ₹900</td></tr>
+            <tr><td>30 Nov</td><td>Freelance work</td><td>Income</td><td><span class="chip in">Income</span></td><td class="right amount-in">+ ₹5,000</td></tr>
+            <tr><td>29 Nov</td><td>Mobile recharge</td><td>Bills</td><td><span class="chip out">Expense</span></td><td class="right amount-out">− ₹299</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="two-col">
+      <section class="panel" id="budget">
+        <p class="eyebrow">SPENDING PLAN</p><h2>Monthly budget</h2>
+        <div class="budget-row"><div><b>Food</b><span>₹3,200 / ₹5,000</span></div><div class="track"><i style="width:64%"></i></div></div>
+        <div class="budget-row"><div><b>Travel</b><span>₹1,600 / ₹3,000</span></div><div class="track"><i style="width:53%"></i></div></div>
+        <div class="budget-row"><div><b>Bills</b><span>₹2,100 / ₹2,500</span></div><div class="track"><i style="width:84%"></i></div></div>
+        <div class="budget-row"><div><b>Shopping</b><span>₹2,400 / ₹4,000</span></div><div class="track"><i style="width:60%"></i></div></div>
+        <p class="note">Budget bars are visual examples and do not update automatically.</p>
+      </section>
+
+      <section class="panel" id="reports">
+        <p class="eyebrow">MONTHLY BREAKDOWN</p><h2>Expense categories</h2>
+        <div class="category"><span class="dot food"></span><span>Food</span><b>₹3,200</b></div>
+        <div class="category"><span class="dot travel"></span><span>Travel</span><b>₹1,600</b></div>
+        <div class="category"><span class="dot bills"></span><span>Bills</span><b>₹2,100</b></div>
+        <div class="category"><span class="dot shopping"></span><span>Shopping</span><b>₹2,400</b></div>
+        <div class="category"><span class="dot other"></span><span>Other</span><b>₹4,250</b></div>
+        <div class="legend-bar"><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="note">This is a static category summary using sample values.</p>
+      </section>
+    </div>
+
+    <section class="panel add-panel">
+      <div><p class="eyebrow">QUICK ENTRY DESIGN</p><h2>Add a transaction</h2>
+      <p class="note">This sample form is for layout demonstration only. HTML and CSS alone cannot save entries or calculate totals.</p></div>
+      <form>
+        <label>Description<input type="text" placeholder="e.g. Lunch"></label>
+        <label>Amount (₹)<input type="number" placeholder="e.g. 250"></label>
+        <label>Category<select><option>Choose category</option><option>Food</option><option>Travel</option><option>Bills</option><option>Shopping</option></select></label>
+        <label>Type<select><option>Expense</option><option>Income</option></select></label>
+        <button type="button">Demo button</button>
+      </form>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 PennyWise Expense Tracker</span><span>Simple budgeting starts with awareness.</span></div></footer>
+</body>
+</html>
